@@ -14,7 +14,7 @@ const HospitalLocationPicker = dynamic(() => import("./HospitalLocationPicker").
 });
 
 /** The hospital portal's login page (the existing Health Pin hospital login). */
-const HOSPITAL_LOGIN_URL = (process.env.NEXT_PUBLIC_HOSPITAL_LOGIN_URL ?? "").trim();
+const HOSPITAL_LOGIN_URL = "https://admin.healthpin.in/login";
 
 const initial = {
   hospital_name: "",
@@ -109,10 +109,9 @@ function PasswordField({ name, label, value, error, onChange, hint }: {
 }
 
 function HospitalLoginLink({ className = "" }: { className?: string }) {
-  if (!HOSPITAL_LOGIN_URL) return <span className={className}>Log in from the Health Pin hospital portal.</span>;
   return (
-    <a href={HOSPITAL_LOGIN_URL} className={`inline-flex items-center gap-1.5 font-semibold text-brand hover:underline ${className}`}>
-      <LogIn aria-hidden className="size-4" /> Hospital Login
+    <a href={HOSPITAL_LOGIN_URL} className={`inline-flex min-h-9 items-center gap-1.5 rounded-full bg-brand px-4 text-sm font-semibold text-white transition-colors hover:bg-brand-dark ${className}`}>
+      <LogIn aria-hidden className="size-4" /> Login
     </a>
   );
 }
@@ -310,8 +309,7 @@ export function HospitalRegistrationForm() {
             <div className="mx-auto grid size-16 place-items-center rounded-full bg-[#dcfce7] text-[#16803c]"><Check aria-hidden className="size-8" strokeWidth={2.5} /></div>
             <h2 id="registration-success-title" className="mt-5 text-2xl font-extrabold text-ink">Registration submitted</h2>
             <p className="mt-3 text-sm leading-6 text-muted">
-              Our team will review your details. Once approved, log in with <strong className="text-ink">{successEmail}</strong> and
-              the password you chose, then pick a subscription plan.
+              We&apos;ve sent a verification link to <strong className="text-ink">{successEmail}</strong>. Verify that email first; our team will then review your registration. After approval, activate your account, sign in, and pick a subscription plan.
             </p>
             <div className="mt-7 flex flex-col gap-3">
               {HOSPITAL_LOGIN_URL && (
