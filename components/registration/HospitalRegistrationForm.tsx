@@ -309,7 +309,7 @@ export function HospitalRegistrationForm() {
             <div className="mx-auto grid size-16 place-items-center rounded-full bg-[#dcfce7] text-[#16803c]"><Check aria-hidden className="size-8" strokeWidth={2.5} /></div>
             <h2 id="registration-success-title" className="mt-5 text-2xl font-extrabold text-ink">Registration submitted</h2>
             <p className="mt-3 text-sm leading-6 text-muted">
-              We&apos;ve sent a verification link to <strong className="text-ink">{successEmail}</strong>. Verify that email first; our team will then review your registration. After approval, activate your account, sign in, and pick a subscription plan.
+              Your hospital account for <strong className="text-ink">{successEmail}</strong> is ready. Sign in with the password you created, choose a subscription plan, and complete payment to unlock the Hospital Dashboard.
             </p>
             <div className="mt-7 flex flex-col gap-3">
               {HOSPITAL_LOGIN_URL && (
