@@ -55,8 +55,8 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <Button href="/register-your-hospital" className="hidden !min-h-11 !px-5 sm:inline-flex">
-            Register Your Hospital
+          <Button href="https://admin.healthpin.in/login" className="hidden !min-h-11 !px-5 sm:inline-flex">
+            Sign In / Sign Up
           </Button>
           <button
             type="button"
@@ -99,8 +99,8 @@ export function Navbar() {
                 </motion.li>
               ))}
               <li className="pt-3">
-                <Button href="/register-your-hospital" arrow className="w-full" onClick={() => setOpen(false)}>
-                  Register Your Hospital
+                <Button href="https://admin.healthpin.in/login" arrow className="w-full" onClick={() => setOpen(false)}>
+                  Sign In / Sign Up
                 </Button>
               </li>
             </ul>
